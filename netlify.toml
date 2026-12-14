@@ -1,0 +1,7 @@
+# Configuración para Netlify: la web se publica como sitio estático.
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"

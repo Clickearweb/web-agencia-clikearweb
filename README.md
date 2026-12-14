@@ -53,23 +53,29 @@ Otros comandos:
 ```bash
 npm run build   # arma la versión final (también revisa tipos)
 npm run lint    # revisa el código
-npm start       # sirve la versión final ya armada
+npx serve out   # muestra la versión final ya armada (carpeta out/)
 ```
 
 ---
 
-## Publicarlo en Vercel
+## Publicarlo en Netlify
 
-Ya está publicado en https://web-agencia-clikearweb.vercel.app (equipo bot-ig).
-Para actualizarlo después de un cambio, desde una copia limpia de la carpeta (sin `.git`):
-`vercel deploy --prod --scope bot-ig`. Para armarlo desde cero:
+La web es 100% estática: `npm run build` genera la carpeta `out/` y eso es lo que se publica.
+La configuración ya está en `netlify.toml` (comando `npm run build`, carpeta `out`).
 
-1. Subí la carpeta a un repositorio privado de GitHub (sugerido: `Clickearweb/web-agencia-clikearweb`).
-2. En Vercel: **Add New → Project**, elegí ese repositorio. Vercel detecta Next.js solo; no hace falta configurar nada.
+1. En Netlify: **Add new project → Import an existing project → GitHub**, elegí
+   `Clickearweb/web-agencia-clikearweb`. Toma la configuración sola.
+2. Cada vez que se guarda un cambio en GitHub, Netlify vuelve a publicar.
+   Ojo: cada publicación gasta 15 de los 300 créditos mensuales del plan gratis,
+   así que conviene juntar cambios y publicar de a varios.
 3. Cuando tengas el dominio propio, cargalo en `siteUrl` de `data/site.ts`
-   (o como variable de entorno `NEXT_PUBLIC_SITE_URL` en Vercel) para que el sitemap,
-   las vistas previas en redes y los datos para Google usen la dirección correcta.
-   Sin eso, en Vercel se usa automáticamente la dirección de producción de Vercel.
+   (o como variable `NEXT_PUBLIC_SITE_URL` en Netlify). Sin eso se usa la dirección de Netlify.
+4. El año del pie de página se fija al publicar: en enero hay que volver a publicar.
+
+Plan gratis de Netlify: 300 créditos por mes, nunca cobra. Si se terminan, la web
+se pausa hasta el mes siguiente. Cada GB de visitas gasta 20 créditos.
+
+La versión anterior sigue en Vercel: https://web-agencia-clikearweb.vercel.app (equipo bot-ig).
 
 ---
 

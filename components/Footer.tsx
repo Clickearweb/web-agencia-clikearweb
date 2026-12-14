@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { cacheLife } from "next/cache";
 import { Mail, MapPin, MessageCircle } from "lucide-react";
 import { instagramUrl, nav, site } from "@/data/site";
 import { services } from "@/data/services";
@@ -8,8 +7,6 @@ import { hasWhatsApp, whatsappUrl } from "@/lib/whatsapp";
 import { Container } from "@/components/ui";
 
 async function getCurrentYear() {
-  "use cache";
-  cacheLife("days");
   return new Date().getFullYear();
 }
 

@@ -10,7 +10,7 @@
  *      y el botón flotante no se muestra.
  *  - instagram: usuario de Instagram sin "@". Vacío = no se muestra.
  *  - email: correo de contacto. Vacío = no se muestra.
- *  - siteUrl: dirección final del sitio (ej. el dominio propio). Vacío = se usa la de Vercel o localhost.
+ *  - siteUrl: dirección final del sitio (ej. el dominio propio). Vacío = se usa la de Netlify/Vercel o localhost.
  */
 type SiteConfig = {
   name: string;
@@ -75,6 +75,8 @@ export const nav = [
 export function getSiteUrl(): string {
   const fromConfig = site.siteUrl || process.env.NEXT_PUBLIC_SITE_URL;
   if (fromConfig) return fromConfig.replace(/\/$/, "");
+  // Netlify define URL con la dirección principal del sitio al publicar.
+  if (process.env.NETLIFY && process.env.URL) return process.env.URL.replace(/\/$/, "");
   if (process.env.VERCEL_PROJECT_PRODUCTION_URL)
     return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
   return "http://localhost:3000";
