@@ -1,0 +1,29 @@
+# Pendientes para publicar
+
+## Datos que faltan (no se inventaron)
+- [x] **Número de WhatsApp** → cargado en `data/site.ts` → `whatsappNumber` (provisorio: número personal 11 5663-8823).
+      Cuando haya un número propio de ClikearWeb, cambiarlo solo ahí.
+- [ ] **Usuario de Instagram** → `data/site.ts` → `instagram` (sin @). Vacío = no se muestra.
+- [ ] **Email de contacto** → `data/site.ts` → `email`. Vacío = no se muestra.
+- [ ] **Dominio final del sitio** → `data/site.ts` → `siteUrl` (ej. `https://www.tudominio.com`).
+
+## Imágenes
+- [x] Logo en vector (SVG) → `public/brand/logo-horizontal-dark.svg` (blanco y cian, usado en el sitio), `logo-horizontal.svg` (original, para fondos claros) y `logo-horizontal-white.svg` (todo blanco).
+- [ ] Revisar `public/brand/og-image.png` (la imagen que se ve al compartir el link en redes).
+- [ ] Volver a sacar las capturas del portfolio cuando cambien los sitios
+      (por ejemplo, cuando Heladería Palmeiras tenga sus fotos reales).
+
+## Portfolio
+- [ ] Cuando la agenda de turnos, el panel y el ingreso con Google de Codi Barber y MF estén
+      publicados, sacar `inDevelopment: true` de esas funciones en `data/projects.ts`
+      y borrar la aclaración `statusNote`.
+- [ ] Confirmar con cada negocio que está de acuerdo con aparecer en el portfolio.
+
+## Textos a revisar
+- [ ] Respuestas de preguntas frecuentes (`data/content.ts`): plazos, mantenimiento y medios de pago.
+- [ ] Política de privacidad y Términos (`app/privacidad`, `app/terminos`): son textos generales;
+      conviene que alguien los revise antes de publicar.
+
+## Publicación (solo con tu OK)
+- [ ] Crear el repositorio privado `Clickearweb/web-agencia-clikearweb` y subir el código.
+- [ ] Crear el proyecto en Vercel y conectar el dominio.
