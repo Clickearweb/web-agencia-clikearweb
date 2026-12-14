@@ -25,7 +25,7 @@
       conviene que alguien los revise antes de publicar.
 
 ## Publicación (solo con tu OK)
-- [x] Repositorio privado `Clickearweb/web-agencia-clikearweb` creado y código subido.
+- [x] Repositorio `Clickearweb/web-agencia-clikearweb` creado y código subido (público desde el 14/12/2026: el plan gratis de Netlify no arma repositorios privados de organizaciones).
 - [x] Publicado en Vercel: https://web-agencia-clikearweb.vercel.app
 - [ ] Pasar a Netlify (plan gratis, permite uso comercial): el código ya está listo como sitio estático. Falta crear la cuenta e importar el repositorio. Cuando ande, dar de baja la de Vercel.
 - [ ] Conectar el dominio propio cuando lo tengas (y cargarlo en `siteUrl`).
