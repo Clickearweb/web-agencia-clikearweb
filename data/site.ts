@@ -40,7 +40,7 @@ export const site: SiteConfig = {
   // Provisorio: número personal (11 5663-8823). Cambiarlo acá cuando haya uno de ClikearWeb.
   whatsappNumber: "5491156638823",
   instagram: "",
-  email: "",
+  email: "clickearweb@gmail.com",
 
   whatsappDefaultMessage:
     "Hola, ClikearWeb. Estoy interesado en sus servicios digitales y me gustaría solicitar un presupuesto para mi negocio.",

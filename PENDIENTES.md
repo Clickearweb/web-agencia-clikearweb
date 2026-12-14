@@ -4,7 +4,7 @@
 - [x] **Número de WhatsApp** → cargado en `data/site.ts` → `whatsappNumber` (provisorio: número personal 11 5663-8823).
       Cuando haya un número propio de ClikearWeb, cambiarlo solo ahí.
 - [ ] **Usuario de Instagram** → `data/site.ts` → `instagram` (sin @). Vacío = no se muestra.
-- [ ] **Email de contacto** → `data/site.ts` → `email`. Vacío = no se muestra.
+- [x] **Email de contacto** → cargado: clickearweb@gmail.com (`data/site.ts` → `email`).
 - [ ] **Dominio final del sitio** → `data/site.ts` → `siteUrl` (ej. `https://www.tudominio.com`).
 
 ## Imágenes
