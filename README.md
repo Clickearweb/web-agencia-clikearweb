@@ -60,6 +60,10 @@ npm start       # sirve la versión final ya armada
 
 ## Publicarlo en Vercel
 
+Ya está publicado en https://web-agencia-clikearweb.vercel.app (equipo bot-ig).
+Para actualizarlo después de un cambio, desde una copia limpia de la carpeta (sin `.git`):
+`vercel deploy --prod --scope bot-ig`. Para armarlo desde cero:
+
 1. Subí la carpeta a un repositorio privado de GitHub (sugerido: `Clickearweb/web-agencia-clikearweb`).
 2. En Vercel: **Add New → Project**, elegí ese repositorio. Vercel detecta Next.js solo; no hace falta configurar nada.
 3. Cuando tengas el dominio propio, cargalo en `siteUrl` de `data/site.ts`

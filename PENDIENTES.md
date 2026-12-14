@@ -25,5 +25,6 @@
       conviene que alguien los revise antes de publicar.
 
 ## Publicación (solo con tu OK)
-- [ ] Crear el repositorio privado `Clickearweb/web-agencia-clikearweb` y subir el código.
-- [ ] Crear el proyecto en Vercel y conectar el dominio.
+- [x] Repositorio privado `Clickearweb/web-agencia-clikearweb` creado y código subido.
+- [x] Publicado en Vercel: https://web-agencia-clikearweb.vercel.app
+- [ ] Conectar el dominio propio cuando lo tengas (y cargarlo en `siteUrl`).
